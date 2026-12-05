@@ -1,0 +1,1002 @@
+[
+  {
+    "wnid": "n02124075",
+    "name": "Egyptian cat",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04067472",
+    "name": "reel",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n04540053",
+    "name": "volleyball",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n04099969",
+    "name": "rocking chair",
+    "category": "Дом и интерьер"
+  },
+  {
+    "wnid": "n07749582",
+    "name": "lemon",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n01641577",
+    "name": "bullfrog",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02802426",
+    "name": "basketball",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n09246464",
+    "name": "cliff",
+    "category": "Природа"
+  },
+  {
+    "wnid": "n07920052",
+    "name": "espresso",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n03970156",
+    "name": "plunger",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03891332",
+    "name": "parking meter",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n02106662",
+    "name": "German shepherd",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03201208",
+    "name": "dining table",
+    "category": "Дом и интерьер"
+  },
+  {
+    "wnid": "n02279972",
+    "name": "monarch",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02132136",
+    "name": "brown bear",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04146614",
+    "name": "school bus",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n07873807",
+    "name": "pizza",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n02364673",
+    "name": "guinea pig",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04507155",
+    "name": "umbrella",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n03854065",
+    "name": "organ",
+    "category": "Музыкальные инструменты"
+  },
+  {
+    "wnid": "n03838899",
+    "name": "oboe",
+    "category": "Музыкальные инструменты"
+  },
+  {
+    "wnid": "n03733131",
+    "name": "maypole",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n01443537",
+    "name": "goldfish",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n07875152",
+    "name": "potpie",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n03544143",
+    "name": "hourglass",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n09428293",
+    "name": "seashore",
+    "category": "Природа"
+  },
+  {
+    "wnid": "n03085013",
+    "name": "computer keyboard",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n02437312",
+    "name": "Arabian camel",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n07614500",
+    "name": "ice cream",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n03804744",
+    "name": "nail",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n04265275",
+    "name": "space heater",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n02963159",
+    "name": "cardigan",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02486410",
+    "name": "baboon",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01944390",
+    "name": "snail",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n09256479",
+    "name": "coral reef",
+    "category": "Природа"
+  },
+  {
+    "wnid": "n02058221",
+    "name": "albatross",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04275548",
+    "name": "spider web",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02321529",
+    "name": "sea cucumber",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02769748",
+    "name": "backpack",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02099712",
+    "name": "Labrador retriever",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n07695742",
+    "name": "pretzel",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n02056570",
+    "name": "king penguin",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02281406",
+    "name": "sulphur butterfly",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01774750",
+    "name": "tarantula",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02509815",
+    "name": "lesser panda",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03983396",
+    "name": "pop bottle",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n07753592",
+    "name": "banana",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n04254777",
+    "name": "sock",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02233338",
+    "name": "cockroach",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04008634",
+    "name": "projectile",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02823428",
+    "name": "beer bottle",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02236044",
+    "name": "mantis",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03393912",
+    "name": "freight car",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n07583066",
+    "name": "guacamole",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n04074963",
+    "name": "remote control",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n01629819",
+    "name": "European fire salamander",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n09332890",
+    "name": "lakeside",
+    "category": "Природа"
+  },
+  {
+    "wnid": "n02481823",
+    "name": "chimpanzee",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03902125",
+    "name": "pay-phone",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n03404251",
+    "name": "fur coat",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n09193705",
+    "name": "alp",
+    "category": "Природа"
+  },
+  {
+    "wnid": "n03637318",
+    "name": "lampshade",
+    "category": "Дом и интерьер"
+  },
+  {
+    "wnid": "n04456115",
+    "name": "torch",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n02666196",
+    "name": "abacus",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n03796401",
+    "name": "moving van",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02795169",
+    "name": "barrel",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02123045",
+    "name": "tabby",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01855672",
+    "name": "goose",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01882714",
+    "name": "koala",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02917067",
+    "name": "bullet train",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02988304",
+    "name": "CD player",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n04398044",
+    "name": "teapot",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02843684",
+    "name": "birdhouse",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02423022",
+    "name": "gazelle",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02669723",
+    "name": "academic gown",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n04465501",
+    "name": "tractor",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02165456",
+    "name": "ladybug",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03770439",
+    "name": "miniskirt",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02099601",
+    "name": "golden retriever",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04486054",
+    "name": "triumphal arch",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02950826",
+    "name": "cannon",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03814639",
+    "name": "neck brace",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n04259630",
+    "name": "sombrero",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n03424325",
+    "name": "gasmask",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02948072",
+    "name": "candle",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03179701",
+    "name": "desk",
+    "category": "Дом и интерьер"
+  },
+  {
+    "wnid": "n03400231",
+    "name": "frying pan",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02206856",
+    "name": "bee",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03160309",
+    "name": "dam",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n01984695",
+    "name": "spiny lobster",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03977966",
+    "name": "police van",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n03584254",
+    "name": "iPod",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n04023962",
+    "name": "punching bag",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n02814860",
+    "name": "beacon",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n01910747",
+    "name": "jellyfish",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04596742",
+    "name": "wok",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03992509",
+    "name": "potter's wheel",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n04133789",
+    "name": "sandal",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n03937543",
+    "name": "pill bottle",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02927161",
+    "name": "butcher shop",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n01945685",
+    "name": "slug",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02395406",
+    "name": "hog",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02125311",
+    "name": "cougar",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03126707",
+    "name": "crane",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n04532106",
+    "name": "vestment",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02268443",
+    "name": "dragonfly",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02977058",
+    "name": "cash machine",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n07734744",
+    "name": "mushroom",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n03599486",
+    "name": "jinrikisha",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n04562935",
+    "name": "water tower",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n03014705",
+    "name": "chest",
+    "category": "Дом и интерьер"
+  },
+  {
+    "wnid": "n04251144",
+    "name": "snorkel",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n04356056",
+    "name": "sunglasses",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02190166",
+    "name": "fly",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03670208",
+    "name": "limousine",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02002724",
+    "name": "black stork",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02074367",
+    "name": "dugong",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04285008",
+    "name": "sports car",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n04560804",
+    "name": "water jug",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n04366367",
+    "name": "suspension bridge",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02403003",
+    "name": "ox",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n07615774",
+    "name": "ice lolly",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n04501370",
+    "name": "turnstile",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03026506",
+    "name": "Christmas stocking",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02906734",
+    "name": "broom",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n01770393",
+    "name": "scorpion",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04597913",
+    "name": "wooden spoon",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03930313",
+    "name": "picket fence",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n04118538",
+    "name": "rugby ball",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n04179913",
+    "name": "sewing machine",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n04311004",
+    "name": "steel arch bridge",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02123394",
+    "name": "Persian cat",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04070727",
+    "name": "refrigerator",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n02793495",
+    "name": "barn",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02730930",
+    "name": "apron",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02094433",
+    "name": "Yorkshire terrier",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04371430",
+    "name": "swimming trunks",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n04328186",
+    "name": "stopwatch",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n03649909",
+    "name": "lawn mower",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n04417672",
+    "name": "thatch",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n03388043",
+    "name": "fountain",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n01774384",
+    "name": "black widow",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02837789",
+    "name": "bikini",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n07579787",
+    "name": "plate",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n04399382",
+    "name": "teddy",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02791270",
+    "name": "barbershop",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n03089624",
+    "name": "confectionery",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02814533",
+    "name": "beach wagon",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n04149813",
+    "name": "scoreboard",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n07747607",
+    "name": "orange",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n03355925",
+    "name": "flagpole",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n01983481",
+    "name": "American lobster",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04487081",
+    "name": "trolleybus",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n03250847",
+    "name": "drumstick",
+    "category": "Музыкальные инструменты"
+  },
+  {
+    "wnid": "n03255030",
+    "name": "dumbbell",
+    "category": "Спорт"
+  },
+  {
+    "wnid": "n02892201",
+    "name": "brass",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n02883205",
+    "name": "bow tie",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n03100240",
+    "name": "convertible",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02415577",
+    "name": "bighorn",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02480495",
+    "name": "orangutan",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01698640",
+    "name": "American alligator",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01784675",
+    "name": "centipede",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n04376876",
+    "name": "syringe",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03444034",
+    "name": "go-kart",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n01917289",
+    "name": "brain coral",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01950731",
+    "name": "sea slug",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03042490",
+    "name": "cliff dwelling",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n07711569",
+    "name": "mashed potato",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n04532670",
+    "name": "viaduct",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n03763968",
+    "name": "military uniform",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n07768694",
+    "name": "pomegranate",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n02999410",
+    "name": "chain",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03617480",
+    "name": "kimono",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n06596364",
+    "name": "comic book",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n01768244",
+    "name": "trilobite",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02410509",
+    "name": "bison",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03976657",
+    "name": "pole",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n01742172",
+    "name": "boa constrictor",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n03980874",
+    "name": "poncho",
+    "category": "Одежда и аксессуары"
+  },
+  {
+    "wnid": "n02808440",
+    "name": "bathtub",
+    "category": "Дом и интерьер"
+  },
+  {
+    "wnid": "n02226429",
+    "name": "grasshopper",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02231487",
+    "name": "walking stick",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02085620",
+    "name": "Chihuahua",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n01644900",
+    "name": "tailed frog",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02129165",
+    "name": "lion",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n02699494",
+    "name": "altar",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n03837869",
+    "name": "obelisk",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02815834",
+    "name": "beaker",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n07720875",
+    "name": "bell pepper",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n02788148",
+    "name": "bannister",
+    "category": "Здание"
+  },
+  {
+    "wnid": "n02909870",
+    "name": "bucket",
+    "category": "Предметы"
+  },
+  {
+    "wnid": "n03706229",
+    "name": "magnetic compass",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n07871810",
+    "name": "meat loaf",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n03447447",
+    "name": "gondola",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02113799",
+    "name": "standard poodle",
+    "category": "Животные"
+  },
+  {
+    "wnid": "n12267677",
+    "name": "acorn",
+    "category": "Природа"
+  },
+  {
+    "wnid": "n03662601",
+    "name": "lifeboat",
+    "category": "Транспорт"
+  },
+  {
+    "wnid": "n02841315",
+    "name": "binoculars",
+    "category": "Электроника и приборы"
+  },
+  {
+    "wnid": "n07715103",
+    "name": "cauliflower",
+    "category": "Еда и напитки"
+  },
+  {
+    "wnid": "n02504458",
+    "name": "African elephant",
+    "category": "Животные"
+  }
+]
